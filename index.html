@@ -363,4 +363,4 @@ applyTheme();$('view').textContent=flat?'Globe':'2D';k=fitK();layout();k=fitK();
 let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{const w=cv.getBoundingClientRect();if(Math.abs(w.width-W)>1||Math.abs(w.height-H)>1)layout()},200)});
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',e=>{if(!prefs.theme){theme=e.matches?'dark':'light';applyTheme();draw()}});
 </script></body></html>
-<link rel="apple-touch-icon" sizes="1024x1024" href="icon-v2.png">
+<link rel="apple-touch-icon" href="/World-Quiz/icon-v2.png">
